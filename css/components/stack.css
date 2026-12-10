@@ -48,6 +48,15 @@
   word-break: break-word;
 }
 
+/* Expo y Render son negros: en el tema oscuro se invierten a blanco */
+.stack-icon-mono {
+  filter: invert(1);
+}
+
+:root.light .stack-icon-mono {
+  filter: none;
+}
+
 .stack-pair {
   display: flex;
   gap: 1rem;
@@ -64,4 +73,23 @@
   color: var(--text-muted);
   font-size: 1.2rem;
   align-self: center;
+}
+
+@media (max-width: 480px) {
+
+  .stack-pair {
+    gap: 0.5rem;
+    padding-right: 0;
+    border-right: none;
+  }
+
+  .stack-icon {
+    width: 62px;
+  }
+
+  .stack-icon img {
+    width: 44px;
+    height: 44px;
+  }
+
 }
