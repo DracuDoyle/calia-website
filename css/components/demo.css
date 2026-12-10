@@ -30,7 +30,11 @@
 }
 
 .demo-gallery-authflow,
-.demo-gallery-tutor {
+.demo-gallery-tutor,
+.demo-gallery-reports,
+.demo-gallery-communication,
+.demo-gallery-learning,
+.demo-gallery-selfregulation {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
