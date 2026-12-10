@@ -1,7 +1,7 @@
 export const translations = {
 
     en: {
-        hero_badge:                    'In Development',
+        hero_badge:                    'Functional Prototype',
         hero_acronym:                  'Communication, Autoregulation, Learning, Intelligent Adaptive system.',
         hero_tagline:                  '"Designed for the way they think."',
         hero_btn:                      'See Screenshots ↓',
@@ -29,6 +29,7 @@ export const translations = {
         demo_auth_label:               'Authentication Flow',
         demo_tutor_label:              'Tutor Dashboard and Settings',
         demo_reports_label:            'Progress Reports',
+        demo_patient_label:            'Patient Modules',
         demo_communication_label:      'Communication',
         demo_learning_label:           'Learning',
         demo_selfregulation_label:     'Self-regulation',
@@ -43,7 +44,7 @@ export const translations = {
     },
 
     es: {
-        hero_badge:                    'En Desarrollo',
+        hero_badge:                    'Prototipo Funcional',
         hero_acronym:                  'Sistema de Calma, Aprendizaje, Lenguaje, Inteligente Adaptativo',
         hero_tagline:                  '"Diseñado para la forma en la que ellos piensan."',
         hero_btn:                      'Ver capturas de pantalla ↓',
@@ -71,6 +72,7 @@ export const translations = {
         demo_auth_label:               'Flujo de Autenticación',
         demo_tutor_label:              'Panel y Ajustes del Tutor',
         demo_reports_label:            'Reportes de Progreso',
+        demo_patient_label:            'Módulos del Paciente',
         demo_communication_label:      'Comunicación',
         demo_learning_label:           'Aprendizaje',
         demo_selfregulation_label:     'Autorregulación',

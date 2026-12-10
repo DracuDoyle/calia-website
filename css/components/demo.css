@@ -29,21 +29,105 @@
   margin-bottom: 1.2rem;
 }
 
-.demo-gallery-authflow,
-.demo-gallery-tutor,
-.demo-gallery-reports,
-.demo-gallery-communication,
-.demo-gallery-learning,
-.demo-gallery-selfregulation {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
+
+
+/* ---------- Subcategorías (Módulos del Paciente) ---------- */
+
+#demo .demo-module + .demo-module {
+  margin-top: 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-ghost);
+}
+
+.demo-sublabel {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+
+.demo-module .demo-carousel {
+  margin-bottom: 1.5rem;
+}
+
+
+
+/* ---------- Carrusel ---------- */
+
+.demo-carousel {
+  position: relative;
   margin-bottom: 3rem;
 }
+
+.demo-gallery {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding: 4px 0;
+}
+
+.demo-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-btn {
+  display: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY( -50% );
+  z-index: 2;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--border-ghost-elements);
+  background-color: var(--bg-header);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: var(--accent);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.3s ease, opacity 0.3s ease;
+}
+
+.carousel-btn:hover {
+  border-color: var(--accent);
+}
+
+.carousel-btn:disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.carousel-prev {
+  left: 0.5rem;
+}
+
+.carousel-next {
+  right: 0.5rem;
+}
+
+.demo-carousel.has-overflow .carousel-btn {
+  display: flex;
+}
+
+
+
+/* ---------- Capturas ---------- */
 
 .demo-screenshot {
   height: 380px;
   width: auto;
+  flex-shrink: 0;
+  scroll-snap-align: start;
   border-radius: 12px;
   border: 1px solid var(--border-ghost);
   object-fit: cover;
@@ -56,7 +140,15 @@
 }
 
 @media (max-width: 768px) {
+
   .demo-screenshot {
     height: 280px;
   }
+
+  .carousel-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 1.3rem;
+  }
+
 }
