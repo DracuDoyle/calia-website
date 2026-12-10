@@ -37,6 +37,9 @@ export const translations = {
         contact_title:                 'Contact',
         contact_description:           'Interested in CALIA or want to know more about me? Feel free to reach out.',
         contact_portfolio_label:       'Personal Website (Portfolio)',
+        footer_arasaac_before:         'The pictographic symbols used are the property of the Government of Aragón and have been created by Sergio Palao for',
+        footer_arasaac_after:          ', which distributes them under a Creative Commons BY-NC-SA license.',
+        footer_project:                'Modular Project',
     },
 
     es: {
@@ -76,6 +79,9 @@ export const translations = {
         contact_title:                 'Contacto',
         contact_description:           '¿Interesado en CALIA o quieres saber más sobre mí? No dudes en contactarme.',
         contact_portfolio_label:       'Sitio Personal (Portafolio)',
+        footer_arasaac_before:         'Los símbolos pictográficos utilizados son propiedad del Gobierno de Aragón y han sido creados por Sergio Palao para',
+        footer_arasaac_after:          ', que los distribuye bajo Licencia Creative Commons BY-NC-SA.',
+        footer_project:                'Proyecto Modular',
     }
 
 };
