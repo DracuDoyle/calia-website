@@ -31,12 +31,22 @@
 
 
 
-/* ---------- Subcategorías (Módulos del Paciente) ---------- */
+/* ---------- Módulos del Paciente: un solo carrusel con separadores ---------- */
 
-#demo .demo-module + .demo-module {
-  margin-top: 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--border-ghost);
+.demo-group {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.demo-group + .demo-group {
+  padding-left: 1rem;
+  border-left: 1px solid var(--border-ghost-elements);
+}
+
+.demo-group-images {
+  display: flex;
+  gap: 1rem;
 }
 
 .demo-sublabel {
@@ -46,11 +56,8 @@
   color: var(--accent);
   letter-spacing: 0.2em;
   text-transform: uppercase;
+  white-space: nowrap;
   margin-bottom: 0.8rem;
-}
-
-.demo-module .demo-carousel {
-  margin-bottom: 1.5rem;
 }
 
 
