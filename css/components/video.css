@@ -19,6 +19,7 @@
 
   width: min( 100%, var(--video-width) );
   aspect-ratio: var(--video-ratio);
+  margin: 0 auto;
   border-radius: 12px;
   border: 1px solid var(--border-ghost-elements);
   overflow: hidden;
