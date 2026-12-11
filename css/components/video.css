@@ -1,0 +1,33 @@
+#video {
+  padding: 5rem 0;
+  border-top: 1px solid var(--border-ghost);
+}
+
+#video > p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  max-width: 700px;
+  margin-bottom: 2rem;
+}
+
+/* El video es vertical: se muestra con proporción de celular (9:16).
+   Si en YouTube aparece con barras negras a los lados, cambia
+   --video-ratio a 16 / 9 y --video-width a 760px. */
+.video-frame {
+  --video-ratio: 9 / 16;
+  --video-width: 360px;
+
+  width: min( 100%, var(--video-width) );
+  aspect-ratio: var(--video-ratio);
+  border-radius: 12px;
+  border: 1px solid var(--border-ghost-elements);
+  overflow: hidden;
+  background-color: var(--bg-surface);
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
