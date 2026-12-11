@@ -1,0 +1,26 @@
+#download {
+  padding: 3rem 0;
+}
+
+.download-box {
+  padding: 1.5rem 1.8rem;
+  border: 2px solid var(--border-ghost-elements);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background-color: var(--bg-surface);
+}
+
+.download-box h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+}
+
+.download-box p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  max-width: 100%;
+}
