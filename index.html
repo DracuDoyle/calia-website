@@ -5,6 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CALIA</title>
+
+    <!-- Aplica el tema guardado antes de dibujar la página, para que no parpadee -->
+    <script>
+        try {
+            if( localStorage.getItem( 'theme' ) === 'light' ) {
+                document.documentElement.classList.add( 'light' );
+            }
+        } catch( error ) {}
+    </script>
+
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -76,8 +86,8 @@
 
                 <div class="about-card">
                     <div class="about-card-content">
-                        <h3 data-i18n="about_patient_title">
-                            <span class="about-card-icons">👦👧</span> Patient
+                        <h3>
+                            <span class="about-card-icons">👦👧</span> <span data-i18n="about_patient_title">Patient</span>
                         </h3>
                         <p data-i18n="about_patient_description">The child who uses the app to communicate through pictograms, complete adaptive learning exercises, and self-regulate through interactive emotional tools.</p>
                     </div>
@@ -85,8 +95,8 @@
 
                 <div class="about-card">
                     <div class="about-card-content">
-                        <h3 data-i18n="about_tutor_title">
-                            <span class="about-card-icons">🙎‍♂️🙎</span> Tutor
+                        <h3>
+                            <span class="about-card-icons">🙎‍♂️🙎</span> <span data-i18n="about_tutor_title">Tutor</span>
                         </h3>
                         <p data-i18n="about_tutor_description">Parent or caregiver who monitors the child's progress, configures the app, and receives AI-generated reports with personalized recommendations.</p>
                     </div>
@@ -225,53 +235,53 @@
 
                 <div class="stack-pair">
                     <div class="stack-icon">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="52" height="52" />
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="52" height="52" alt="" />
                         <span>JavaScript</span>
                     </div>
                     <span class="stack-pair-plus">+</span>
                     <div class="stack-icon">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="52" height="52" />
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="52" height="52" alt="" />
                         <span>React Native</span>
                     </div>
                     <span class="stack-pair-plus">+</span>
                     <div class="stack-icon">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="52" height="52" class="stack-icon-mono" />
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="52" height="52" class="stack-icon-mono" alt="" />
                         <span>Expo</span>
                     </div>
                 </div>
 
                 <div class="stack-pair">
                     <div class="stack-icon">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="52" height="52" />
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="52" height="52" alt="" />
                         <span>Python</span>
                     </div>
                     <span class="stack-pair-plus">+</span>
                     <div class="stack-icon">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="52" height="52" />
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="52" height="52" alt="" />
                         <span>FastAPI</span>
                     </div>
                     <span class="stack-pair-plus">+</span>
                     <div class="stack-icon">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="52" height="52" />
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="52" height="52" alt="" />
                         <span>scikit-learn</span>
                     </div>
                 </div>
 
                 <div class="stack-pair">
                     <div class="stack-icon">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="52" height="52" />
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="52" height="52" alt="" />
                         <span>PostgreSQL</span>
                     </div>
                     <span class="stack-pair-plus">+</span>
                     <div class="stack-icon">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="52" height="52" />
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="52" height="52" alt="" />
                         <span>Supabase</span>
                     </div>
                 </div>
 
                 <div class="stack-pair">
                     <div class="stack-icon">
-                        <img src="https://cdn.simpleicons.org/render" width="52" height="52" class="stack-icon-mono" />
+                        <img src="https://cdn.simpleicons.org/render" width="52" height="52" class="stack-icon-mono" alt="" />
                         <span>Render</span>
                     </div>
                 </div>
@@ -290,7 +300,7 @@
             <div class="contact-grid">
 
                 <a class="contact-card" href="https://www.linkedin.com/in/juan-bayron-fregoso-rivera" target="_blank" rel="noopener noreferrer">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" />
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="" />
                     <div>
                         <span class="contact-label">LinkedIn</span>
                         <span class="contact-sub">Bayron Fregoso</span>
@@ -298,21 +308,23 @@
                 </a>
 
                 <a class="contact-card" href="https://github.com/DracuDoyle" target="_blank" rel="noopener noreferrer">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="36" height="36" />
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="36" height="36" alt="" />
                     <div>
                         <span class="contact-label">GitHub</span>
                         <span class="contact-sub">DracuDoyle</span>
                     </div>
                 </a>
 
-                <a class="contact-card" id="email-card" href="#" >
-                    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" />
-                    <div>
-                        <span class="contact-label">Email</span>
-                        <span class="contact-sub" id="email-text">———</span>
-                    </div>
+                <div class="contact-card" id="email-card">
+                    <a class="contact-card-link" id="email-link" href="#">
+                        <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="" />
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <span class="contact-sub" id="email-text">———</span>
+                        </div>
+                    </a>
                     <button id="copy-btn" aria-label="Copy email">⧉</button>
-                </a>
+                </div>
 
                 <a class="contact-card" id="portfolio-card" href="https://DracuDoyle.github.io" target="_blank" rel="noopener noreferrer">
                     <div>
